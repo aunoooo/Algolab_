@@ -1,0 +1,275 @@
+/* Professional Color Scheme */
+:root {
+    --bg-primary: #0f0f0f;
+    --bg-secondary: #1a1a1a;
+    --bg-tertiary: #2d2d2d;
+    --accent-gold: #ffd700;
+    --accent-dark-gold: #b8860b;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-accent: #ffd700;
+    --border: #444444;
+    --success: #00ff88;
+    --error: #ff4444;
+}
+
+/* Base Styling */
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Custom Background Classes */
+.bg-dark-custom {
+    background-color: var(--bg-secondary) !important;
+}
+
+/* Text Colors */
+.text-gold {
+    color: var(--accent-gold) !important;
+}
+
+.text-light-gray {
+    color: var(--text-secondary) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.separator-line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+    width: 200px;
+    margin-top: 1rem;
+}
+
+/* Control Panel */
+.control-panel {
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Gold Buttons */
+.btn-gold {
+    background-color: var(--accent-gold);
+    border-color: var(--accent-gold);
+    color: black;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    padding: 1rem;
+    min-height: 80px;
+}
+
+.btn-gold:hover {
+    background-color: var(--accent-dark-gold);
+    border-color: var(--accent-dark-gold);
+    color: black;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.btn-gold:disabled {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border);
+    color: var(--text-secondary);
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-outline-gold {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+    background-color: transparent;
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--accent-gold);
+    color: black;
+}
+
+/* Information Panel */
+.info-panel {
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.info-box {
+    background-color: var(--bg-tertiary);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    word-break: break-all;
+}
+
+/* Log Panel */
+.log-panel {
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    flex: 1;
+}
+
+.log-content {
+    background-color: var(--bg-tertiary);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    min-height: 300px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Welcome Message */
+.welcome-message {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Status Bar */
+.status-bar {
+    background-color: var(--bg-primary);
+    border-top: 1px solid var(--border);
+    padding: 10px 0;
+    margin-top: auto;
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.network-info {
+    font-size: 0.85rem;
+}
+
+/* Modal Customization */
+.modal-content.bg-dark-custom {
+    background-color: var(--bg-secondary) !important;
+}
+
+.border-gold {
+    border-color: var(--accent-gold) !important;
+}
+
+.form-control.bg-dark {
+    background-color: var(--bg-tertiary) !important;
+}
+
+.form-control.border-gold {
+    border-color: var(--border) !important;
+}
+
+.form-control.bg-dark:focus {
+    background-color: var(--bg-tertiary) !important;
+    border-color: var(--accent-gold) !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25) !important;
+}
+
+/* Alert Customizations */
+.alert-info {
+    background-color: rgba(255, 215, 0, 0.1);
+    border-color: var(--accent-gold);
+    color: var(--text-primary);
+}
+
+.alert-warning {
+    background-color: rgba(255, 193, 7, 0.1);
+    border-color: #ffc107;
+    color: var(--text-primary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .btn-gold {
+        min-height: 60px;
+        padding: 0.75rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .info-box {
+        font-size: 0.85rem;
+    }
+    
+    .status-bar .d-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}
+
+/* Scrollbar Styling */
+.log-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.log-content::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+.log-content::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+.log-content::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-gold);
+}
+
+/* Animation Classes */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Button Loading State */
+.btn-loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
